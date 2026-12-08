@@ -2,28 +2,28 @@
 class BetterWaCli < Formula
   desc "WhatsApp CLI for AI agents: you approve every send (fork of wacli)"
   homepage "https://github.com/TheVilfer/better-wa-cli"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.0/better-wa-cli_0.4.0_darwin_arm64.tar.gz"
-      sha256 "0ac0a3869b40b975f13270f300c089dd3dd067f3abb93eaef1025e185ed9ef46"
+      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.1/better-wa-cli_0.4.1_darwin_arm64.tar.gz"
+      sha256 "a911c17297fd9028579fc03ef66d1e22cd5513a6575d3f1157ee2d24cb077883"
     end
     on_intel do
-      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.0/better-wa-cli_0.4.0_darwin_amd64.tar.gz"
-      sha256 "b87179e14640e336ee424bd2e099e81e97f5393f7b1e16479a894b2668c8d805"
+      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.1/better-wa-cli_0.4.1_darwin_amd64.tar.gz"
+      sha256 "d61328d798a3ac0563a211be2b8fdd2898f8dba37f1dfade91a34130cd35c799"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.0/better-wa-cli_0.4.0_linux_arm64.tar.gz"
-      sha256 "60be5929d98c88f7d20480ac8a0b5a6402e866c95369f5a9beeff5a3fbf2c588"
+      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.1/better-wa-cli_0.4.1_linux_arm64.tar.gz"
+      sha256 "fa2d1c0cb8134bae5c57adb738b5b349a6c1f58f56e809c926cc79e17b7eee5d"
     end
     on_intel do
-      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.0/better-wa-cli_0.4.0_linux_amd64.tar.gz"
-      sha256 "627d54ed40edeafcac70afcf04cc593578015fc08d68ed6e522200dc92f9ea3b"
+      url "https://github.com/TheVilfer/better-wa-cli/releases/download/bwa-v0.4.1/better-wa-cli_0.4.1_linux_amd64.tar.gz"
+      sha256 "19136dd3f12a59f7a0e892b790bfb3569e9ecfede7ff7dd7b1c669c3d71da438"
     end
   end
 
