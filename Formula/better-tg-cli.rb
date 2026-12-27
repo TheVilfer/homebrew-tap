@@ -2,28 +2,28 @@
 class BetterTgCli < Formula
   desc "Unofficial agent-friendly Telegram client for the command line"
   homepage "https://github.com/TheVilfer/better-tg-cli"
-  version "0.41.3"
+  version "0.41.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.3/better-tg-cli-0.41.3-darwin-arm64.tar.xz"
-      sha256 "92d76b17f9947ff41a9308c2317d46c4cf0cd766f4c30ccb926ac143acc93843"
+      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.4/better-tg-cli-0.41.4-darwin-arm64.tar.xz"
+      sha256 "90fd8f235dda897046ee6f279dee03a4a1cb30cbbf4301bca501be9f99ebf505"
     end
     on_intel do
-      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.3/better-tg-cli-0.41.3-darwin-x64.tar.xz"
-      sha256 "846b447f6965dbc896a5f0114aa7e7be188e403e147bf08f7432d85f095706f8"
+      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.4/better-tg-cli-0.41.4-darwin-x64.tar.xz"
+      sha256 "35d1c47b46e14512f96877793bc8a2057dc7888239a1d6c5f6cf03219f37af43"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.3/better-tg-cli-0.41.3-linux-arm64.tar.xz"
-      sha256 "6000ced98e8e404f67de3b28a93cb4f6271249bd1f13075d650648a856e6e792"
+      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.4/better-tg-cli-0.41.4-linux-arm64.tar.xz"
+      sha256 "faae0bbd3d3173a0028cffb24919a244b241b239448373682e1d91e8bb665fb7"
     end
     on_intel do
-      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.3/better-tg-cli-0.41.3-linux-x64.tar.xz"
-      sha256 "af69c1f5845f1444d0824dcf401bdfc38a22028868df35ffca25abfb06c89f7b"
+      url "https://github.com/TheVilfer/better-tg-cli/releases/download/v0.41.4/better-tg-cli-0.41.4-linux-x64.tar.xz"
+      sha256 "8ff855fc7c994686f3cedddce0e9e119800fe1bca3b376616cf3c3b3121bb1ba"
     end
   end
 
